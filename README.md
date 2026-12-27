@@ -1,6 +1,10 @@
 # Practical PKM
 
-A minimal Obsidian theme from [Practical PKM](https://practicalpkm.com). Crisp neutrals, the system font (SF Pro on a Mac) and one signature flourish: the purple → blue gradient.
+Practical PKM is a clean, minimal theme designed for writers, from [Practical PKM](https://practicalpkm.com). It has crisp neutral colors, system fonts, and one splash of color: a purple to blue gradient on your note titles and top-level headings. It comes in light mode, dark mode, and a true black mode for OLED screens, with soft gray sidebars.
+
+The little touches are the fun part: a burst of confetti when you tick off a task, a cursor that glides from purple to blue when you move to a new line, link underlines that draw in when you hover over them, and a small star in the middle of dividers. It also includes 20 task statuses, such as in progress, cancelled, important, question, idea and win, using the same letters as other community themes.
+
+The theme works without any plugins. Add the Style Settings plugin and you can pick from six gradient presets or choose your own two colors, change the heading fonts, turn on focus mode, switch to a card layout, or give your folders rainbow colors.
 
 ![Practical PKM in light and dark mode](cover.png)
 
